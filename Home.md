@@ -1,0 +1,2 @@
+# TinyCqrs
+A small CQRS Library based on the [CQRS In Practice](https://www.pluralsight.com/courses/cqrs-in-practice) course by Vladimir Khorikov. Some of the code in this library was extended directly from Vladimir's examples in the course.
