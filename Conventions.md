@@ -1,3 +1,0 @@
-- It is good practice to seperate your read models from your write models. In the sample code, Entity Framework is used for writing to the system and Dapper is used for reads. Write models are stored in the Domain project, with read models in a sub folder 'Read'.
-
-- Where possible, place your commands or queries in the same cs file as the handler. This makes for better F12 discovery of the associated code. In some scenarios this may not be possible, such as in a blazor wasm project where the command and query handlers will exist in an API project.
